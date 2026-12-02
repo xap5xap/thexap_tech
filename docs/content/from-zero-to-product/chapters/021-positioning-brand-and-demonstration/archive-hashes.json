@@ -1,0 +1,42 @@
+{
+  "blog.md": {
+    "sha256": "94c1607ae1594f87eb022897c059798d41f6de83b9fa28afc2ad30547568c82d",
+    "bytes": 8377
+  },
+  "companion.md": {
+    "sha256": "c1e184a90cbd06998286ff06e447e07b307f173b14815e4c65091b74e8f7fc3d",
+    "bytes": 2221
+  },
+  "linkedin.md": {
+    "sha256": "6950d33ecb403d4f2f6d9e83ac59a6e440adf2e67cf7b07d2cd18bc7d3f39c5d",
+    "bytes": 1129
+  },
+  "twitter.md": {
+    "sha256": "9438ce1c6392ccf963170875857cb09e82a9bebb9f35edc438635dc4de25793f",
+    "bytes": 1378
+  },
+  "x-standalone.md": {
+    "sha256": "b23a44d8bfe27d5606227b8f9ce0f879d5181060565b3f44343fd99d9a4a628c",
+    "bytes": 250
+  },
+  "images/hero.png": {
+    "sha256": "97f35766aa969c5e389cafee16efae36b4efc80841806f3841e6c6deb23638cd",
+    "bytes": 2201921
+  },
+  "images/claim-storyboard.png": {
+    "sha256": "78a20919019508dab04e664427d5ca5529099c1ff5d3b6ba4aa9ad3b2f93e208",
+    "bytes": 93774
+  },
+  "linkedin-ready.md": {
+    "sha256": "e83e69355dd62cd4df0623e5e3a34e5b48be5ababb9132497d918b0b3b4f830c",
+    "bytes": 962
+  },
+  "twitter-ready.md": {
+    "sha256": "935e691b77827121b034273d91a91e267818161fd8c68cbc2bfbb5f4ed68cad9",
+    "bytes": 1427
+  },
+  "x-standalone-ready.md": {
+    "sha256": "a77cb40fb156c7674471c72405f531c9d36f8677179d762932f65ff20f07585d",
+    "bytes": 299
+  }
+}
